@@ -1,0 +1,17 @@
+:root{--ink:#17224d;--paper:#f3f6fb;--card:#fff;--accent:#3346d3;--mark:#ffe66b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Trebuchet MS",sans-serif}
+main{max-width:900px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:2rem;background:linear-gradient(transparent 60%,var(--mark) 60%);display:inline-block}
+input{width:100%;padding:10px;border:1px solid #bcc5e0;border-radius:6px;font:inherit}
+button{padding:10px 16px;border:0;border-radius:6px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
+button.plain{background:none;color:var(--accent)}
+.login{max-width:340px;margin:12vh auto;display:grid;gap:12px;padding:24px}
+.entry{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;align-items:end;background:var(--card);padding:16px;border-radius:10px}
+.stats{display:flex;gap:28px;flex-wrap:wrap}.stats b{font-size:1.6rem}
+.scroll{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #dde3f2}
+tr.low{background:#fff6c2}
+.error{color:#b3261e;margin:8px 0}
